@@ -16,9 +16,6 @@
     "filter_source": {
         "alacdec": "dec_alac.c"
     },
-    "extension": {
-        "caf": "audio"
-    },
     "using": [
         "mm_solver_minimal_1.0.1",
         "mm_solver_1.0.1",
